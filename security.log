@@ -1,0 +1,13 @@
+2026-12-01 10:14:45,927 - INFO - New user registered: testuser
+2026-12-01 10:14:46,005 - INFO - Successful login: testuser from 192.168.1.10
+2026-12-01 10:14:46,090 - WARNING - Failed login: testuser from 192.168.1.10
+2026-12-01 10:14:46,156 - WARNING - Failed login: testuser from 192.168.1.10
+2026-12-01 10:14:46,218 - WARNING - Failed login: testuser from 192.168.1.10
+2026-12-01 10:14:46,280 - WARNING - Failed login: testuser from 192.168.1.10
+2026-12-01 10:14:46,333 - WARNING - LOCKOUT: username testuser locked for 15 minutes
+2026-12-01 10:14:46,337 - WARNING - LOCKOUT: ip 192.168.1.10 locked for 15 minutes
+2026-12-01 10:14:46,341 - WARNING - Failed login: testuser from 192.168.1.10
+2026-12-01 10:14:46,342 - WARNING - Blocked login attempt for testuser from 192.168.1.10
+2026-12-01 10:14:46,343 - WARNING - LOCKOUT: username testuser locked for 15 minutes
+2026-12-01 10:14:46,346 - WARNING - LOCKOUT: ip 192.168.1.10 locked for 15 minutes
+2026-12-01 10:14:46,413 - INFO - Successful login: testuser from 192.168.1.10
